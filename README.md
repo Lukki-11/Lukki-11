@@ -14,7 +14,7 @@
 Estudiante de último curso de **Desarrollo de Aplicaciones Multiplataforma (DAM)**, con formación previa en sistemas y redes. Busco prácticas o un puesto de **desarrollador junior con orientación full stack**.
 
 - **Disponibilidad:** desde verano de 2027, presencial en Málaga, híbrido o remoto
-- **Idiomas:** español · inglés (B1)
+- **Idiomas:** castellano · inglés (B1)
 - **Correo:** lucca@jajb.net
 
 ## Tecnologías
